@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LowBall Company</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,sans-serif;
+    }
+
+    body{
+      background:linear-gradient(135deg,#0f172a,#1e293b);
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:white;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      display:flex;
+      gap:40px;
+      align-items:center;
+      justify-content:space-between;
+      padding:40px;
+    }
+
+    .left{
+      flex:1;
+    }
+
+    .left h1{
+      font-size:70px;
+      color:#38bdf8;
+      margin-bottom:20px;
+    }
+
+    .left p{
+      font-size:20px;
+      line-height:1.6;
+      color:#cbd5e1;
+      margin-bottom:30px;
+    }
+
+    .left a{
+      display:inline-block;
+      padding:15px 30px;
+      background:#38bdf8;
+      color:#0f172a;
+      text-decoration:none;
+      border-radius:12px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .left a:hover{
+      background:#0ea5e9;
+      transform:translateY(-2px);
+    }
+
+    .forms{
+      flex:1;
+      display:flex;
+      flex-direction:column;
+      gap:30px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.08);
+      padding:30px;
+      border-radius:20px;
+      backdrop-filter:blur(10px);
+      box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    .card h2{
+      margin-bottom:20px;
+      color:#38bdf8;
+    }
+
+    .input-group{
+      margin-bottom:18px;
+    }
+
+    .input-group input{
+      width:100%;
+      padding:14px;
+      border:none;
+      border-radius:10px;
+      background:#1e293b;
+      color:white;
+      font-size:16px;
+      outline:none;
+    }
+
+    .btn{
+      width:100%;
+      padding:15px;
+      border:none;
+      border-radius:12px;
+      background:#38bdf8;
+      color:#0f172a;
+      font-size:17px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#0ea5e9;
+    }
+
+    .footer{
+      position:fixed;
+      bottom:15px;
+      color:#94a3b8;
+      font-size:14px;
+    }
+
+    @media(max-width:900px){
+
+      .container{
+        flex-direction:column;
+      }
+
+      .left{
+        text-align:center;
+      }
+
+      .left h1{
+        font-size:50px;
+      }
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="left">
+
+      <h1>LowBall</h1>
+
+      <p>
+        Добро пожаловать в LowBall Company —
+        современную платформу для бизнеса,
+        инвестиций и новых возможностей.
+      </p>
+
+      <a href="#register">
+        Начать
+      </a>
+
+    </div>
+
+    <div class="forms">
+
+      <form class="card" id="register" method="POST" action="/register">
+
+        <h2>Регистрация</h2>
+
+        <div class="input-group">
+          <input
+            type="text"
+            name="name"
+            placeholder="Ваше имя"
+            required
+          >
+        </div>
+
+        <div class="input-group">
+          <input
+            type="email"
+            name="email"
+            placeholder="Email"
+            required
+          >
+        </div>
+
+        <div class="input-group">
+          <input
+            type="password"
+            name="password"
+            placeholder="Пароль"
+            required
+          >
+        </div>
+
+        <button type="submit" class="btn">
+          Зарегистрироваться
+        </button>
+
+      </form>
+
+      <form class="card" method="POST" action="/login">
+
+        <h2>Вход</h2>
+
+        <div class="input-group">
+          <input
+            type="email"
+            name="email"
+            placeholder="Email"
+            required
+          >
+        </div>
+
+        <div class="input-group">
+          <input
+            type="password"
+            name="password"
+            placeholder="Пароль"
+            required
+          >
+        </div>
+
+        <button type="submit" class="btn">
+          Войти
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <div class="footer">
+    © 2026 LowBall Company
+  </div>
+
+</body>
+</html>

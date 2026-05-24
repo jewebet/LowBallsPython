@@ -1,0 +1,10 @@
+{
+    "lowBalls": {
+        "fsdfsdf": {
+            "email": "sdf3434@gmail.com",
+            "password": "scrypt:32768:8:1$yA6V8lm3dXR0xXOr$42ae4f7c64210a6541774f52872db07c0d93ccf2afdc5d1a38e1f3ef89587f3ad3579182f79894f3b269b2823f6afdf9b0b25a5a03c21b7f074d258aaac26eef",
+            "credit": 0,
+            "status": "PoorBall"
+        }
+    }
+}
